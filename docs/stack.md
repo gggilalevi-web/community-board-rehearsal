@@ -11,8 +11,8 @@ Fake read-only data, one page, 25-minute delivery. Next.js, Supabase and Vercel 
 | Layer | Choice |
 |---|---|
 | Markup / style | `index.html`, `styles.css`, RTL (`dir="rtl"`, `lang="he"`) |
-| Logic | `app.js` (ES2020, no frameworks, no npm) |
-| Data | `data.js` exposing a global `DATA` object (works on `file://` and Pages, unlike `fetch` of JSON locally) |
+| Logic | `app.js` boots each section (ES2020, no frameworks, no npm); one `js/<module>.js` + `css/<module>.css` per section (`calendar`, `members`, `tip-countdown`) |
+| Data | `data.js` exposing a global `DATA` object (works on `file://` and Pages, unlike `fetch` of JSON locally), read by each `js/<module>.js` |
 | Time | `Intl.DateTimeFormat` with `timeZone: 'Asia/Jerusalem'` |
 | Hosting | GitHub Pages, branch `main`, folder `/` |
 | Brand | Autostrada: charcoal `#1A1D23`, lime `#C3EF00`, deep green `#5F7D00`; favicon + "נבנה באהבה על ידי אוטוסטרדה" credit |

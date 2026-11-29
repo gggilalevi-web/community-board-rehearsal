@@ -1,0 +1,55 @@
+<!doctype html>
+<html dir="rtl" lang="he">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>נשים, אוטומציה וחדשנות</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/calendar.css">
+  <link rel="stylesheet" href="css/members.css">
+  <link rel="stylesheet" href="css/tip-countdown.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">נשים, אוטומציה וחדשנות</h1>
+      <p class="site-tagline">לוח הקהילה</p>
+    </div>
+  </header>
+
+  <main class="container board">
+    <section id="calendar" class="card" aria-labelledby="calendar-title">
+      <h2 id="calendar-title">לוח אירועים</h2>
+      <div id="calendar-root"></div>
+    </section>
+
+    <section id="members" class="card" aria-labelledby="members-title">
+      <h2 id="members-title">ספריית חברות</h2>
+      <div id="members-root"></div>
+    </section>
+
+    <section id="tip" class="card" aria-labelledby="tip-title">
+      <h2 id="tip-title">הטיפ היומי</h2>
+      <div id="tip-root"></div>
+    </section>
+
+    <section id="countdown" class="card" aria-labelledby="countdown-title">
+      <h2 id="countdown-title">המפגש הבא</h2>
+      <div id="countdown-root"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="credit">נבנה באהבה על ידי אוטוסטרדה</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/members.js"></script>
+  <script src="js/tip-countdown.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
