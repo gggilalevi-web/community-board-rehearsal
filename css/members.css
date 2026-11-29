@@ -1,1 +1,70 @@
 /* members section styles: owned by its feature session (page-members). */
+.mem-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.mem-search {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.mem-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.mem-input {
+  width: 100%;
+  max-width: 24rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--charcoal);
+  font: inherit;
+}
+.mem-input:focus-visible { border-color: var(--green); }
+.mem-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.mem-status {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.mem-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 0.75rem;
+}
+.mem-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.375rem;
+  min-width: 0;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+.mem-name {
+  margin: 0;
+  font-size: 1rem;
+}
+/* The field chip on a card is a label, not a button. */
+.mem-card .mem-field { cursor: default; }
+.mem-card .mem-field:hover { border-color: var(--border); }
+.mem-bio {
+  margin: 0;
+  max-width: 100%;
+  color: var(--muted);
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
