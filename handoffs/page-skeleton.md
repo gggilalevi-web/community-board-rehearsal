@@ -3,7 +3,7 @@
 - Branch: s/page-skeleton
 - Allowed scope: index.html, styles.css, data.js, app.js, js/**, favicon.svg, docs/stack.md (file list only), docs/control.md (status table only), handoffs/page-skeleton.md
 - IDs: M1 (foundation for US-001..US-005)
-- Status: waiting
+- Status: in progress
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
@@ -12,6 +12,7 @@
 ## Log
 - claimed
 - skeleton, data, stubs and docs pushed (ea6e973); stopped on the css/** scope question
+- reply 001 received
 
 ## What changed
 - `index.html`: `dir="rtl" lang="he"`, title, favicon, header, 4 sections (`#calendar`, `#members`, `#tip`, `#countdown`), each with an `h2` and its empty `*-root`, footer credit. Script and link order exactly per the contract.
