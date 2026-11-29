@@ -3,17 +3,16 @@
 - Branch: s/page-calendar
 - Allowed scope: js/calendar.js, css/calendar.css, handoffs/page-calendar.md
 - IDs: M2, US-001, US-002
-- Status: in progress
+- Status: done
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
-1. PR #4 ready: https://github.com/gggilalevi-web/community-board-rehearsal/pull/4. Merge? Recommendation: yes. All behaviour items are in, and the 28 headless checks pass at 1280px and 375px with no console errors.
 
 ## Log
 - claimed
 - calendar built and pushed; 28/28 headless checks pass
 - merged origin/main (already up to date); PR #4 opened; asked for merge
-- reply 001 received
+- reply 001 received: PR #4 already merged by the planning chat (verified merged); done
 
 ## What changed
 - `js/calendar.js`: `window.Calendar.init(root, DATA)` (same contract). Month grid with Hebrew weekday headers (א׳–ש׳, Sunday first), RTL via the page direction. "Today", the opening month and each event's day/time all come from `Intl.DateTimeFormat` with `timeZone: 'Asia/Jerusalem'`. Month maths uses UTC noon dates, so the viewer's own zone never shifts a day.
