@@ -1,0 +1,125 @@
+/* Shared styles. Feature sections add their own rules in css/<module>.css. */
+:root {
+  --charcoal: #1A1D23;
+  --lime: #C3EF00;
+  --green: #5F7D00;
+  --bg: #F6F7F2;
+  --surface: #FFFFFF;
+  --muted: #555A63;
+  --border: #E2E5DA;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgba(26, 29, 35, 0.06), 0 4px 16px rgba(26, 29, 35, 0.06);
+  --font: system-ui, -apple-system, "Segoe UI", Arial, "Noto Sans Hebrew", "Arial Hebrew", "David", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--charcoal);
+  background: var(--bg);
+}
+
+h1, h2, h3 { line-height: 1.25; margin: 0 0 0.75rem; }
+
+a { color: var(--green); }
+a:hover { color: var(--charcoal); }
+
+/* Visible focus ring for keyboard users */
+:focus { outline: none; }
+:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px rgba(195, 239, 0, 0.45);
+  border-radius: 6px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+/* Header */
+.site-header {
+  background: var(--charcoal);
+  color: #FFFFFF;
+  padding-block: 1.5rem;
+  border-bottom: 4px solid var(--lime); /* lime as accent only */
+}
+.site-title { font-size: 1.75rem; margin: 0; }
+.site-tagline { margin: 0.25rem 0 0; color: #D7DAE0; }
+
+/* Board layout: stacked on mobile, 2 columns on wide screens */
+.board {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding-block: 1.5rem;
+}
+@media (min-width: 900px) {
+  .board { grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+}
+
+/* Card */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  min-width: 0;
+}
+.card > h2 {
+  font-size: 1.25rem;
+  padding-inline-start: 0.75rem;
+  border-inline-start: 4px solid var(--lime); /* accent bar, not text */
+}
+
+/* Chip / tag */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--charcoal);
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.chip:hover { border-color: var(--green); }
+.chip.is-active {
+  background: var(--charcoal);
+  border-color: var(--charcoal);
+  color: var(--lime); /* lime on charcoal, never on white */
+}
+
+/* Placeholder shown by stub modules */
+.placeholder {
+  margin: 0;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Footer */
+.site-footer {
+  padding-block: 1.5rem 2rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.credit { margin: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
