@@ -3,15 +3,17 @@
 - Branch: s/page-skeleton
 - Allowed scope: index.html, css/** (added by reply 001), styles.css, data.js, app.js, js/**, favicon.svg, docs/stack.md (file list only), docs/control.md (status table only), handoffs/page-skeleton.md
 - IDs: M1 (foundation for US-001..US-005)
-- Status: in progress
+- Status: waiting
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
+1. PR #3 ready: https://github.com/gggilalevi-web/community-board-rehearsal/pull/3. Merge? Recommendation: yes. All contract items are in, and the file:// checks are clean at 1280px and 375px with no console errors.
 
 ## Log
 - claimed
 - skeleton, data, stubs and docs pushed (ea6e973); stopped on the css/** scope question
 - reply 001 received: css/** approved; css stubs added, checks rerun clean
+- PR #3 opened; asked for merge
 
 ## What changed
 - `index.html`: `dir="rtl" lang="he"`, title, favicon, header, 4 sections (`#calendar`, `#members`, `#tip`, `#countdown`), each with an `h2` and its empty `*-root`, footer credit. Script and link order exactly per the contract.
