@@ -3,15 +3,17 @@
 - Branch: s/page-tip-countdown
 - Allowed scope: js/tip-countdown.js, css/tip-countdown.css, handoffs/page-tip-countdown.md
 - IDs: US-004, US-005, BR-1, BR-2, M4
-- Status: in progress
+- Status: waiting
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
+1. PR #6 ready: https://github.com/gggilalevi-web/community-board-rehearsal/pull/6. Merge? Recommendation: yes. All behaviour items are in and 22/22 headless checks pass. Please confirm Open items 1 ("started" lasts until Israeli midnight, then the countdown moves to the next club meeting) and 2 (geresh ׳) with the merge.
 
 ## Log
 - claimed
 - tip + countdown built; 22/22 headless checks pass
 - merged origin/main (already up to date)
+- PR #6 opened; asked for merge
 
 ## What changed
 - `js/tip-countdown.js`: `window.TipCountdown.init(tipRoot, countdownRoot, DATA)` (same contract).
