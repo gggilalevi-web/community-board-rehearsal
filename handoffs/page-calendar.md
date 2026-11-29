@@ -3,7 +3,7 @@
 - Branch: s/page-calendar
 - Allowed scope: js/calendar.js, css/calendar.css, handoffs/page-calendar.md
 - IDs: M2, US-001, US-002
-- Status: waiting
+- Status: in progress
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
@@ -13,6 +13,7 @@
 - claimed
 - calendar built and pushed; 28/28 headless checks pass
 - merged origin/main (already up to date); PR #4 opened; asked for merge
+- reply 001 received
 
 ## What changed
 - `js/calendar.js`: `window.Calendar.init(root, DATA)` (same contract). Month grid with Hebrew weekday headers (א׳–ש׳, Sunday first), RTL via the page direction. "Today", the opening month and each event's day/time all come from `Intl.DateTimeFormat` with `timeZone: 'Asia/Jerusalem'`. Month maths uses UTC noon dates, so the viewer's own zone never shifts a day.
