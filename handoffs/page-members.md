@@ -3,7 +3,7 @@
 - Branch: s/page-members
 - Allowed scope: js/members.js, css/members.css, handoffs/page-members.md
 - IDs: US-003, M3
-- Status: waiting
+- Status: in progress
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
@@ -13,6 +13,7 @@
 - claimed
 - built, checks 22/22, merged origin/main (page-calendar #4), merge was clean, checks 22/22 again
 - PR #5 opened, asked for merge approval
+- reply 001 received
 
 ## What changed
 - `js/members.js`: `window.Members.init(root, DATA)` renders a search field (label "חיפוש לפי שם"), field chips ("הכל" + one per `DATA.fields`, `<button aria-pressed>`, one active), a count line in an `aria-live="polite"` element ("נמצאו N חברות" / "נמצאה חברה אחת" / "אין תוצאות"), and a card list. The search trims spaces, ignores case and matches part of a name. Search and chip are combined with AND. All DATA text is set with `textContent`. There is no `innerHTML` in the file.
