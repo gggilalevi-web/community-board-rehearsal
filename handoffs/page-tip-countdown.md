@@ -3,18 +3,18 @@
 - Branch: s/page-tip-countdown
 - Allowed scope: js/tip-countdown.js, css/tip-countdown.css, handoffs/page-tip-countdown.md
 - IDs: US-004, US-005, BR-1, BR-2, M4
-- Status: in progress
+- Status: done
 <!-- Status values: in progress | waiting | done | blocked. "waiting" = questions below, reply comes via the plan branch. -->
 
 ## Waiting for
-1. PR #6 ready: https://github.com/gggilalevi-web/community-board-rehearsal/pull/6. Merge? Recommendation: yes. All behaviour items are in and 22/22 headless checks pass. Please confirm Open items 1 ("started" lasts until Israeli midnight, then the countdown moves to the next club meeting) and 2 (geresh ׳) with the merge.
 
 ## Log
 - claimed
 - tip + countdown built; 22/22 headless checks pass
 - merged origin/main (already up to date)
 - PR #6 opened; asked for merge
-- reply 001 received
+- reply 001 received: open items 1 and 2 approved as built; PR #6 already merged by the planning chat
+- done
 
 ## What changed
 - `js/tip-countdown.js`: `window.TipCountdown.init(tipRoot, countdownRoot, DATA)` (same contract).
@@ -36,8 +36,8 @@ Automated (headless Chromium over CDP from `file://`, browser run with `TZ=Ameri
 - Owner, by hand: look at it on GitHub Pages after merge (a session can't see Pages before `main`).
 
 ## Open items
-1. Deviation (decision for owner): the behaviour rule "earliest future club_meeting, else המפגש התחיל" conflicts with the check "10:00:01 on 7.12 reads המפגש התחיל", because e10 (21.12) is still in the future. To meet both and PRD US-005, a club meeting that started earlier on the current Israeli day shows "המפגש התחיל" until Israeli midnight; after that the countdown moves to the next club meeting. "המפגש התחיל" also shows once no future meeting is left. Recommendation: keep it this way.
-2. The date uses the Hebrew geresh (`ב׳`, same as the calendar) instead of the ASCII apostrophe in the prompt. Recommendation: keep it for consistency.
+1. Approved as built (reply 001). Deviation: the behaviour rule "earliest future club_meeting, else המפגש התחיל" conflicts with the check "10:00:01 on 7.12 reads המפגש התחיל", because e10 (21.12) is still in the future. To meet both and PRD US-005, a club meeting that started earlier on the current Israeli day shows "המפגש התחיל" until Israeli midnight; after that the countdown moves to the next club meeting. "המפגש התחיל" also shows once no future meeting is left. Recommendation: keep it this way.
+2. Approved as built (reply 001). The date uses the Hebrew geresh (`ב׳`, same as the calendar) instead of the ASCII apostrophe in the prompt. Recommendation: keep it for consistency.
 3. GitHub Pages is not this session's job (planning chat enables it after merge). Expected URL: https://gggilalevi-web.github.io/community-board-rehearsal/
 
 ## Needs from others
