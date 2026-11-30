@@ -1,1 +1,74 @@
-/* tip-countdown section styles: owned by its feature session (page-tip-countdown). */
+/* tip-countdown section styles: owned by its feature session (page-tip-countdown). Prefix: .tc- */
+
+/* Daily tip */
+.tc-tip { margin: 0; }
+.tc-tip-body {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+.tc-tip-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.tc-field { cursor: default; } /* label, not a control */
+.tc-field:hover { border-color: var(--border); }
+
+/* Countdown */
+.tc-meeting { margin-bottom: 1rem; }
+.tc-meeting-title { margin: 0; font-weight: 700; font-size: 1.125rem; }
+.tc-meeting-date { margin: 0.125rem 0 0; color: var(--muted); }
+
+.tc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.tc-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 0.25rem;
+  background: var(--charcoal);
+  border-radius: 10px;
+  border-bottom: 3px solid var(--lime); /* lime as accent only */
+}
+.tc-num {
+  color: var(--lime); /* lime on charcoal, never on white */
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.tc-unit-label { color: #D7DAE0; font-size: 0.875rem; }
+
+.tc-started {
+  margin: 0;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: var(--charcoal);
+  color: var(--lime);
+  border-radius: 10px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+@media (max-width: 400px) {
+  .tc-num { font-size: 1.5rem; }
+}
+
+/* Visually hidden, still read by screen readers */
+.tc-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
